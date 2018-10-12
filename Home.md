@@ -4,7 +4,7 @@ More than [ 4.5 billion people in the world own a cell phone](https://www.statis
 
 We practically live on our mobile devices aka cell phones, tablets, laptops etc.
 
-# # ![mobile phone users in the world](https://images.pexels.com/photos/1083622/pexels-photo-1083622.jpeg?auto=compress&cs=tinysrgb&h=350)
+ # ![mobile phone users in the world](https://images.pexels.com/photos/1083622/pexels-photo-1083622.jpeg?auto=compress&cs=tinysrgb&h=350)
 
 From waking up until the moment we go to sleep, we are constantly using our mobile devices for one thing or the other.
 
